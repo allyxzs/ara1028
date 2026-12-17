@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 420" role="img" aria-label="Soil risks">
+<rect width="760" height="420" rx="24" fill="#0b0f14"/>
+<text x="36" y="52" fill="#eef4f8" font-family="sans-serif" font-size="26" font-weight="700">ARA 1028 · Soil Guardian — demo risks</text>
+<text x="36" y="120" fill="#a8b6c2" font-family="sans-serif" font-size="19">erosion</text>
+<rect x="210" y="96" width="500" height="30" rx="15" fill="#ffffff22"/>
+<rect x="210" y="96" width="440" height="30" rx="15" fill="#ff4d4d"/>
+<text x="722" y="120" fill="#eef4f8" font-family="sans-serif" font-size="20" font-weight="700" text-anchor="end">88</text>
+<text x="36" y="196" fill="#a8b6c2" font-family="sans-serif" font-size="19">compaction</text>
+<rect x="210" y="172" width="500" height="30" rx="15" fill="#ffffff22"/>
+<rect x="210" y="172" width="265" height="30" rx="15" fill="#ffb03c"/>
+<text x="722" y="196" fill="#eef4f8" font-family="sans-serif" font-size="20" font-weight="700" text-anchor="end">53</text>
+<text x="36" y="272" fill="#a8b6c2" font-family="sans-serif" font-size="19">salinization</text>
+<rect x="210" y="248" width="500" height="30" rx="15" fill="#ffffff22"/>
+<rect x="210" y="248" width="200" height="30" rx="15" fill="#ffb03c"/>
+<text x="722" y="272" fill="#eef4f8" font-family="sans-serif" font-size="20" font-weight="700" text-anchor="end">40</text>
+<text x="36" y="348" fill="#a8b6c2" font-family="sans-serif" font-size="19">contamination</text>
+<rect x="210" y="324" width="500" height="30" rx="15" fill="#ffffff22"/>
+<rect x="210" y="324" width="130" height="30" rx="15" fill="#5fd97a"/>
+<text x="722" y="348" fill="#eef4f8" font-family="sans-serif" font-size="20" font-weight="700" text-anchor="end">26</text>
+</svg>
